@@ -9,7 +9,7 @@ let package = Package(
         .library(name: "SimpleSwiftBLE", targets: ["SimpleSwiftBLE"])
     ],
     targets: [
-        .binaryTarget(name: "CSimpleBLE", url: "https://github.com/simpleble/simpleswiftble/releases/download/v1.5.1-dev.2/CSimpleBLE.xcframework.zip", checksum: "d369157a859c0e5fa604cbda38d88400c8c2a7f53ca6cd2dda6abbde1f611ab2"),
+        .binaryTarget(name: "CSimpleBLE", url: "https://github.com/simpleble/simpleswiftble/releases/download/v1.5.1-dev.3/CSimpleBLE.xcframework.zip", checksum: "725ef63637a6301e751e7d02a9256be127fa6b439da87b7d26c1766d3fdb3a2a"),
         .target(
             name: "SimpleSwiftBLE",
             dependencies: ["CSimpleBLE"],
